@@ -1,7 +1,7 @@
 import random
 secret_number = random.randint (1,100)
 attempts = 0
-max_attempts=10
+max_attempts=5
 guess = ""
 print ()
 print ("im thinking of a number between 1-100")
